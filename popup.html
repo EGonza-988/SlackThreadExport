@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Slack Thread Export</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">Slack Thread Export</h1>
+    <label for="url-field" class="label">スレッドのリンク</label>
+    <textarea
+      id="url-field"
+      class="url-field"
+      rows="3"
+      placeholder="Slackの「Copy link」でコピーしたリンクを貼り付けるか、ここに入力してください"
+    ></textarea>
+    <div class="button-row">
+      <button id="export-btn" class="export-btn">Export (.md)</button>
+      <button id="export-pdf-btn" class="export-btn export-pdf-btn">Export PDF</button>
+    </div>
+    <p class="hint">※ Export時は、Slackのスレッドを開いたタブをアクティブにしてください。</p>
+    <p id="status" class="status" aria-live="polite"></p>
+  </div>
+  <script src="scraper.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
